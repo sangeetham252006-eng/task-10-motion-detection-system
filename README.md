@@ -1,4 +1,4 @@
-# Task 11 - Build Motion Detection System
+# Task 10 - Build Motion Detection System
 
 ## Objective
 To understand motion detection using a PIR sensor with Arduino UNO and control an LED based on motion sensing.
